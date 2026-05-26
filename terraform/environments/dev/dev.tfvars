@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+environment = "dev"
+service_name = "file-processing"
+api_package_path = "api.zip"
+processor_package_path = "processor.zip"
+worker_package_path = "worker.zip"

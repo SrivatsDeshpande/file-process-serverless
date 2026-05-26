@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env*
+backend/layers/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# Terraform
+*.tfstate*
+.terraform/
+terraform.tfstate*
+terraform/source/*.zip
+terraform/source/layer_artifacts/*.zip
+terraform/source/lambda_layers/
+terraform/source/.DS_Store
+.terraform.lock.hcl
+
+# IDE
+.vscode/
+.DS_Store
